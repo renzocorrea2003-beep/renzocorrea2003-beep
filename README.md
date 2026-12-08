@@ -1,5 +1,4 @@
 ## Robotics student · Python, Embedded C, ESP-IDF and C++
 
 ## Certifications
-[Python Developer Certification - freeCodeCamp]
-(https://www.freecodecamp.org/certification/renzocorrea/python-v9)
+[Python Developer Certification - freeCodeCamp](https://www.freecodecamp.org/certification/renzocorrea/python-v9)
